@@ -1,0 +1,14 @@
+[
+  {
+    "id": "quick-3",
+    "title": "3\u2011min Reset (sample 20s)",
+    "length_min": 0.3,
+    "file": "audio/sample_guided_short.wav"
+  },
+  {
+    "id": "bell-only",
+    "title": "Bell Only",
+    "length_min": 0.5,
+    "file": "audio/bell.wav"
+  }
+]
